@@ -3,7 +3,7 @@
 #EXTENC: UTF-8
 
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 06:30 AM 20-12-2026
+# Last Update: 08:30 AM 20-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 
@@ -24,7 +24,7 @@ https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="ZB Cartoon" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartoon
-https://server.zillarbarta.com/zbcatun/video.m3u8
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-name="Zoo Moo" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",Zoo Moo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Bangladesh Betar by TAPAS" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📻 FM Radio",Bangladesh Betar by TAPAS
@@ -42,7 +42,7 @@ https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 #EXTINF:-1 tvg-name="Enterr 10 Bangla" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
 #EXTINF:-1 tvg-name="ZB Cartun" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👶 Kids",ZB Cartun
-https://server.zillarbarta.com/zbcatun/video.m3u8
+https://server.zillarbarta.com/zbmusic/index.m3u8
 #EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="📺 Entertainment 🇧🇩",Ekushey TV
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-name="Zee Bangla HD (Ads Only)" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="👑 Admin",Zee Bangla HD (Ads Only)
@@ -190,7 +190,7 @@ https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 #EXTINF:-1 tvg-name="7S Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",7S Music
 https://cdn.pishow.tv/ott/live/1257/master.m3u8
 #EXTINF:-1 tvg-name="7X Punjabi" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",7X Punjabi
-https://cdn2.in/7xPunjabihls/live.m3u8
+https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="Aaryaa TV" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",Aaryaa TV
 https://stream.ottlive.co.in/aryatvtamil/index.m3u8
 #EXTINF:-1 tvg-name="B4U Music" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎵Music",B4U Music
