@@ -3,7 +3,7 @@
 #EXTENC: UTF-8
 
 # Playlist Name: IPTV-NETWORK - Playlist One
-# Last Update: 08:19 PM 26-12-2026
+# Last Update: 10:20 PM 26-12-2026
 # Website: https://tapas-iptv.github.io/IPTV-Network.com/
 # Facebook Page: www.facebook.com/iptvnetworkbd
 
@@ -242,9 +242,9 @@ https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 #EXTINF:-1 tvg-name="Discovery" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🌍 Discovery",Discovery
 https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO
-http://190.108.91.206:9050/play/a035/index.m3u8
+http://45.228.234.30:16000/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO 2
-http://190.108.91.206:9050/play/a035/index.m3u8
+http://45.228.234.30:16000/play/a009/index.m3u8
 #EXTINF:-1 tvg-name="HBO Sur 2" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",HBO Sur 2
 http://45.188.229.33:8000/play/a12r/index.m3u8
 #EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://tinyurl.com/mr2dec8v" group-title="🎬 Movies",Colors Bangla Cinema
